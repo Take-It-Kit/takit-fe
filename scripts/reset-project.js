@@ -93,9 +93,7 @@ const moveDirectories = async (userInput) => {
         if (userInput === "y") {
           const newAssetPath = path.join(exampleDirPath, "assets/images", asset);
           await fs.promises.rename(assetPath, newAssetPath);
-          console.log(
-            `➡️ /assets/images/${asset} moved to /${exampleDir}/assets/images/${asset}.`
-          );
+          console.log(`➡️ /assets/images/${asset} moved to /${exampleDir}/assets/images/${asset}.`);
         } else {
           await fs.promises.rm(assetPath, { recursive: true, force: true });
           console.log(`❌ /assets/images/${asset} deleted.`);
