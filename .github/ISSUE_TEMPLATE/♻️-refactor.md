@@ -3,9 +3,8 @@ name: "♻️ Refactor"
 about: 코드 구조 개선 및 최적화를 위한 이슈입니다.
 title: "[Refactor] : "
 labels: refactoring
-assignees: ''
+assignees: ""
 type: Task
-
 ---
 
 ## 🧐 리팩토링 대상 및 이유
