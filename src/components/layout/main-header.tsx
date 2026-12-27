@@ -1,4 +1,4 @@
-// 탭 메인 화면 상단 헤더 컴포넌트 (타이틀 + 보조 링크 + 오른쪽 버튼)
+// 탭 메인 화면 상단 헤더 컴포넌트
 import type { ReactNode } from "react";
 
 import { Pressable, Text, View } from "react-native";
