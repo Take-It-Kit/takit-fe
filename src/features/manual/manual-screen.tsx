@@ -7,7 +7,7 @@ import IconButton from "@/components/ui/icon-button";
 
 export default function ManualScreen() {
   return (
-    <View className="flex-1 bg-white">
+    <View className="flex-1 bg-[#FAFAFA]">
       <MainHeader
         title="업무"
         link={{ label: "레시피", onPress: () => {} }}

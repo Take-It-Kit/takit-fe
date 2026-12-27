@@ -26,7 +26,7 @@ export default function MainHeader({ title, link, right, children }: MainHeaderP
 
   return (
     <View
-      className="gap-4 border-b border-[#EDEDED] bg-[#FAFAFA] pb-3 pl-5 pr-[21px]"
+      className="gap-4 bg-[#FAFAFA] pb-3 pl-5 pr-[21px]"
       style={{ paddingTop: insets.top + TITLE_TOP_GAP }}
     >
       <View className="flex-row items-center justify-between pl-1">

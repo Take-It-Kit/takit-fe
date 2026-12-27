@@ -7,7 +7,7 @@ import IconButton from "@/components/ui/icon-button";
 
 export default function ManageScreen() {
   return (
-    <View className="flex-1 bg-white">
+    <View className="flex-1 bg-[#FAFAFA]">
       <MainHeader
         title="관리"
         right={<IconButton icon={SettingsIcon} label="설정" onPress={() => {}} />}

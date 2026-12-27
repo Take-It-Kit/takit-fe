@@ -7,7 +7,7 @@ import IconButton from "@/components/ui/icon-button";
 
 export default function InventoryScreen() {
   return (
-    <View className="flex-1 bg-white">
+    <View className="flex-1 bg-[#FAFAFA]">
       <MainHeader
         title="위치"
         link={{ label: "재고", onPress: () => {} }}

@@ -8,7 +8,7 @@ import IconButton from "@/components/ui/icon-button";
 
 export default function NoticeScreen() {
   return (
-    <View className="flex-1 bg-white">
+    <View className="flex-1 bg-[#FAFAFA]">
       <MainHeader
         title="공지"
         right={
