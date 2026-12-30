@@ -6,6 +6,8 @@ import MoreIcon from "@/assets/icons/common/more.svg";
 import MainHeader from "@/components/layout/main-header";
 import IconButton from "@/components/ui/icon-button";
 
+import NoticeCard from "./notice-card";
+
 export default function NoticeScreen() {
   return (
     <View className="flex-1 bg-[#FAFAFA]">
@@ -20,6 +22,7 @@ export default function NoticeScreen() {
       />
       <View className="flex-1 items-center justify-center">
         <Text>공지</Text>
+        <NoticeCard />
       </View>
     </View>
   );
