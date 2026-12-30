@@ -15,6 +15,7 @@ export const noticeDummyData: Notice[] = [
                 - 머신 가운데 버튼은 전 직원 사용 금지입니다.
                 - 버튼 위치는 첨부 사진을 확인해 주세요.`,
     time: "2026-12-30T18:45:00+09:00",
+    category: "청소",
     imageCount: 4,
     required: true,
   },
@@ -31,6 +32,7 @@ export const noticeDummyData: Notice[] = [
                 - 머신 가운데 버튼은 전 직원 사용 금지입니다.
                 - 버튼 위치는 첨부 사진을 확인해 주세요.`,
     time: "2026-12-30T18:00:00+09:00",
+    category: "행사",
     imageCount: 4,
     required: true,
   },
@@ -47,6 +49,7 @@ export const noticeDummyData: Notice[] = [
                 - 머신 가운데 버튼은 전 직원 사용 금지입니다.
                 - 버튼 위치는 첨부 사진을 확인해 주세요.`,
     time: "2026-12-29T18:30:00+09:00",
+    category: "레시피",
     imageCount: 4,
     required: true,
   },
@@ -63,6 +66,7 @@ export const noticeDummyData: Notice[] = [
                 - 머신 가운데 버튼은 전 직원 사용 금지입니다.
                 - 버튼 위치는 첨부 사진을 확인해 주세요.`,
     time: "2026-12-30T17:30:00+09:00",
+    category: "청소",
     imageCount: 2,
     required: true,
   },
@@ -79,6 +83,7 @@ export const noticeDummyData: Notice[] = [
                 - 머신 가운데 버튼은 전 직원 사용 금지입니다.
                 - 버튼 위치는 첨부 사진을 확인해 주세요.`,
     time: "2026-11-30T18:30:00+09:00",
+    category: "행사",
     imageCount: 0,
     required: true,
   },
