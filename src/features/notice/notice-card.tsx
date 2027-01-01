@@ -1,14 +1,16 @@
-import { Image, ImageSource, Pressable, Text, View } from "react-native";
+import { Image, Pressable, Text, View } from "react-native";
+
+import { useRouter } from "expo-router";
 
 import ViewDetail from "@/assets/icons/common/view-detail.svg";
-import exImage from "@/assets/images/notice-ex-image.png";
 import IconButton from "@/components/ui/icon-button";
 import { Notice } from "@/types/notice";
 import { formatTimeAgo } from "@/utils/formatTimeAgo";
 
-type NoticeCardProps = Omit<Notice, "id">;
+type NoticeCardProps = Notice;
 
 export default function NoticeCard({
+  id,
   title,
   content,
   time,
@@ -16,8 +18,14 @@ export default function NoticeCard({
   imageCount,
   required,
 }: NoticeCardProps) {
+  const router = useRouter();
+
+  const openDetail = () => {
+    router.push({ pathname: "/notice/[id]", params: { id } });
+  };
+
   return (
-    <Pressable className="flex h-12 w-full flex-row items-center px-5">
+    <Pressable onPress={openDetail} className="flex h-12 w-full flex-row items-center px-5">
       {imageCount > 0 && thumbnailImage && (
         <View className="relative mr-3 h-11 w-11 bg-slate-500">
           <Image source={thumbnailImage} />
@@ -36,7 +44,7 @@ export default function NoticeCard({
             </View>
           </View>
           <View className="ml-auto">
-            <IconButton icon={ViewDetail} label="상세보기" onPress={() => {}} />
+            <IconButton icon={ViewDetail} label="상세보기" onPress={openDetail} />
           </View>
         </View>
         <View className="flex-row items-center gap-8">
