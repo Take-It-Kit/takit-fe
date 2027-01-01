@@ -20,7 +20,7 @@ export const noticeDummyData: (NoticeListItem & NoticeDetail)[] = [
     category: "청소",
     images: [exImage, exImage, exImage, exImage],
     imageCount: 4,
-    required: true,
+    required: false,
   },
   {
     id: 2,
@@ -77,7 +77,7 @@ export const noticeDummyData: (NoticeListItem & NoticeDetail)[] = [
     category: "청소",
     images: [exImage, exImage],
     imageCount: 2,
-    required: true,
+    required: false,
   },
   {
     id: 5,

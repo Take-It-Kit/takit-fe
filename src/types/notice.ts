@@ -9,6 +9,7 @@ type NoticeBase = {
   title: string;
   content: string;
   time: string;
+  required?: boolean;
 };
 
 // 공지 리스트 카드용 타입
@@ -16,7 +17,6 @@ export type NoticeListItem = NoticeBase & {
   category: NoticeCategory;
   thumbnailImage?: ImageSource | number;
   imageCount: number;
-  required?: boolean;
 };
 
 // 공지 상세 화면용 타입

@@ -37,6 +37,7 @@ export default function NoticeDetailScreen({
   author,
   time,
   images,
+  required,
 }: NoticeDetailProps) {
   const insets = useSafeAreaInsets();
   const scrollRef = useRef<ScrollViewInstance>(null);
@@ -44,6 +45,8 @@ export default function NoticeDetailScreen({
   // TODO: API 연동 시 서버에 저장된 확인 시각으로 교체
   const [confirmedAt, setConfirmedAt] = useState<Date | null>(null);
 
+  // 확인 버튼은 필독 공지에서 아직 확인하지 않았을 때만 표시
+  const showConfirmButton = required && !confirmedAt;
   const extraBottom = Math.max(0, insets.bottom - DESIGN_BOTTOM_INSET);
 
   return (
@@ -113,7 +116,7 @@ export default function NoticeDetailScreen({
           {content}
         </Text>
       </ScrollView>
-      {!confirmedAt && (
+      {showConfirmButton && (
         <View
           className="pointer-events-none absolute inset-x-0 bottom-0"
           style={{
@@ -133,7 +136,7 @@ export default function NoticeDetailScreen({
             />
           </View>
         )}
-        {!confirmedAt && (
+        {showConfirmButton && (
           <CtaButton label="확인했어요" onPress={() => setConfirmedAt(new Date())} />
         )}
       </View>
