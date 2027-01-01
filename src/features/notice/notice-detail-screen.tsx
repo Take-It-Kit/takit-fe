@@ -48,7 +48,7 @@ export default function NoticeDetailScreen({
 
   return (
     <View className="flex-1 bg-[#FAFAFA]">
-      <BackHeader />
+      <BackHeader fallbackHref="/notice" />
       <ScrollView
         ref={scrollRef}
         className="flex-1"

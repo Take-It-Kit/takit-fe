@@ -15,7 +15,7 @@ export default function NoticeDetailRoute() {
   if (!notice) {
     return (
       <View className="flex-1 bg-white">
-        <BackHeader />
+        <BackHeader fallbackHref="/notice" />
         <Text className="text-center text-[14px] font-medium text-[#929495]">
           공지를 찾을 수 없어요
         </Text>
