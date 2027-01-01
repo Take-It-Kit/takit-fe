@@ -6,7 +6,7 @@ export const noticeDummyData: (NoticeListItem & NoticeDetail)[] = [
   {
     id: 1,
     thumbnailImage: exImage,
-    title: "커피 머신 사용 공지",
+    title: "커피 머신 사용 공지, 커피 머신 사용 공지, 커피 머신 사용 공지",
     content: `안녕하세요. 커피 머신 수리가 완료되어 아래와 같이 안내드립니다.
 1. 스팀 사용 제한
 - 스팀은 제가 따로 사용해도 된다고 말씀드린 직원만 사용해 주세요.
@@ -25,7 +25,7 @@ export const noticeDummyData: (NoticeListItem & NoticeDetail)[] = [
   {
     id: 2,
     thumbnailImage: exImage,
-    title: "커피 머신 사용 공지",
+    title: "커피 머신 사용 공지, 커피 머신 사용 공지, 커피 머신 사용 공지",
     content: `안녕하세요. 커피 머신 수리가 완료되어 아래와 같이 안내드립니다.
 1. 스팀 사용 제한
 - 스팀은 제가 따로 사용해도 된다고 말씀드린 직원만 사용해 주세요.

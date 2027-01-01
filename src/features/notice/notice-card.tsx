@@ -35,23 +35,25 @@ export default function NoticeCard({
         </View>
       )}
       <View className="flex-1">
-        <View className="flex-row items-center">
-          <View className="flex-row items-center gap-2">
+        <View className="flex-row items-center gap-3">
+          <View className="flex-1 flex-row items-center gap-2">
             <View className="size-1.5 rounded-full bg-[#FFBE69]" />
-            <Text className="text-[15px] font-semibold">{title}</Text>
+            <Text numberOfLines={1} className="shrink text-[15px] font-semibold">
+              {title}
+            </Text>
             {required && (
               <View className="h-[18px] w-[27px] items-center justify-center rounded-[1px] bg-[#FFD7A3]">
                 <Text className="text-xs font-medium">필독</Text>
               </View>
             )}
           </View>
-          <View className="ml-auto">
-            <IconButton icon={ViewDetail} label="상세보기" onPress={openDetail} />
-          </View>
+          <IconButton icon={ViewDetail} label="상세보기" onPress={openDetail} />
         </View>
         <View className="flex-row items-center gap-8">
-          <Text className="truncate text-xs font-medium text-[#9FA0A1]">{content}</Text>
-          <Text className="ml-auto shrink-0 font-normal text-[#929494]">{formatTimeAgo(time)}</Text>
+          <Text numberOfLines={1} className="flex-1 text-xs font-medium text-[#9FA0A1]">
+            {content}
+          </Text>
+          <Text className="shrink-0 font-normal text-[#929494]">{formatTimeAgo(time)}</Text>
         </View>
       </View>
     </Pressable>
