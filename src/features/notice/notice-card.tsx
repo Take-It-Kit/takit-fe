@@ -4,10 +4,10 @@ import { useRouter } from "expo-router";
 
 import ViewDetail from "@/assets/icons/common/view-detail.svg";
 import IconButton from "@/components/ui/icon-button";
-import { Notice } from "@/types/notice";
+import { NoticeListItem } from "@/types/notice";
 import { formatTimeAgo } from "@/utils/formatTimeAgo";
 
-type NoticeCardProps = Notice;
+type NoticeCardProps = NoticeListItem;
 
 export default function NoticeCard({
   id,

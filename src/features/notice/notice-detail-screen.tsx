@@ -8,7 +8,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import BackHeader from "@/components/layout/back-header";
 import CtaButton from "@/components/ui/cta-button";
 import ScrollTopButton from "@/components/ui/scroll-top-button";
-import { Notice } from "@/types/notice";
+import { NoticeDetail } from "@/types/notice";
 import { formatTimeAgo } from "@/utils/formatTimeAgo";
 
 const DESIGN_BOTTOM_INSET = 34;
@@ -23,7 +23,7 @@ const MAX_VISIBLE_IMAGES = 3;
 const IMAGE_FADE = "linear-gradient(to right, rgba(237, 237, 237, 0), rgba(242, 242, 242, 0.8))";
 const BOTTOM_FADE = "linear-gradient(to bottom, rgba(250, 250, 250, 0), rgba(250, 250, 250, 0.9))";
 
-type NoticeDetailProps = Notice;
+type NoticeDetailProps = NoticeDetail;
 
 function formatClock(date: Date) {
   const hours = String(date.getHours()).padStart(2, "0");
