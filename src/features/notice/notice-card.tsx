@@ -39,9 +39,11 @@ export default function NoticeCard({
           <View className="flex-row items-center gap-2">
             <View className="size-1.5 rounded-full bg-[#FFBE69]" />
             <Text className="text-[15px] font-semibold">{title}</Text>
-            <View className="h-[18px] w-[27px] items-center justify-center rounded-[1px] bg-[#FFD7A3]">
-              {required && <Text className="text-xs font-medium">필독</Text>}
-            </View>
+            {required && (
+              <View className="h-[18px] w-[27px] items-center justify-center rounded-[1px] bg-[#FFD7A3]">
+                <Text className="text-xs font-medium">필독</Text>
+              </View>
+            )}
           </View>
           <View className="ml-auto">
             <IconButton icon={ViewDetail} label="상세보기" onPress={openDetail} />
