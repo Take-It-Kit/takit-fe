@@ -3,6 +3,8 @@ import { useState } from "react";
 
 import { FlatList, Text, View } from "react-native";
 
+import { useRouter } from "expo-router";
+
 import DashedSeparator from "@/assets/icons/common/dashed-separator.svg";
 import MoreIcon from "@/assets/icons/common/more.svg";
 import MainHeader from "@/components/layout/main-header";
@@ -70,6 +72,7 @@ const recipeItems: ManualListItem[] = recipeDummyData.map((recipe) => ({
 }));
 
 export default function ManualScreen() {
+  const router = useRouter();
   const [mode, setMode] = useState<ManualMode>("task");
   const [keyword, setKeyword] = useState("");
   const [category, setCategory] = useState<string | null>(null);
@@ -97,6 +100,13 @@ export default function ManualScreen() {
     setKeyword("");
     setCategory(null);
     setSort("latest");
+  };
+
+  const openDetail = (id: number) => {
+    router.push({
+      pathname: mode === "task" ? "/manual/task/[id]" : "/manual/recipe/[id]",
+      params: { id },
+    });
   };
 
   const formatTime = (time: string) =>
@@ -133,7 +143,7 @@ export default function ManualScreen() {
               time={formatTime(item.time)}
               unread={item.unread}
               thumbnailImage={item.thumbnailImage}
-              onPress={() => {}}
+              onPress={() => openDetail(item.id)}
             />
           )}
           ItemSeparatorComponent={() => (
