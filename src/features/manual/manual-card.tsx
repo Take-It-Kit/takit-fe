@@ -2,6 +2,7 @@ import { Image, Pressable, Text, View } from "react-native";
 
 import ViewDetailIcon from "@/assets/icons/common/view-detail.svg";
 
+const THUMBNAIL_SIZE = 38;
 const THUMBNAIL_SHADOW = "1px 1px 1.7px 0px rgba(0, 0, 0, 0.34)";
 
 type ManualCardProps = {
@@ -32,7 +33,11 @@ export default function ManualCard({
           className="size-10 rounded-[6px] border border-[#FAFAFA]"
           style={{ boxShadow: THUMBNAIL_SHADOW }}
         >
-          <Image source={thumbnailImage} resizeMode="cover" className="size-full rounded-[6px]" />
+          <Image
+            source={thumbnailImage}
+            resizeMode="cover"
+            style={{ width: THUMBNAIL_SIZE, height: THUMBNAIL_SIZE, borderRadius: 5 }}
+          />
         </View>
       )}
       <View className="flex-1 gap-1">

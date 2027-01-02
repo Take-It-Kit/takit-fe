@@ -1,5 +1,6 @@
 import { Image, ScrollView, Text, View } from "react-native";
 
+const IMAGE_SIZE = 112;
 const RECIPE_TAG_PATTERN = /@\[([^\]]+)\]\((\d+)\)/;
 
 type ManualStepCardProps = {
@@ -31,7 +32,7 @@ export default function ManualStepCard({ order, content, images = [] }: ManualSt
                 key={index}
                 source={image}
                 resizeMode="cover"
-                className="size-28 rounded-[1px]"
+                style={{ width: IMAGE_SIZE, height: IMAGE_SIZE, borderRadius: 1 }}
               />
             ))}
           </ScrollView>
